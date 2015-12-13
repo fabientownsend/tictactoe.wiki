@@ -15,6 +15,12 @@ For the continue integration I used [https://travis-ci.org](Travis) and [https:/
 ![uml tic tac toe](https://lh3.googleusercontent.com/-dyZO_8Om4as/Vm24NZ0f2NI/AAAAAAAAFz4/dVccF2yEh_Y/w1092-h728-no/IMG_9908.JPG)
 
 ## Algorithm
+In game theory, games like Tic Tac Toe are part of Zero-sum game, whatever one player win; the other lose.
+A way to solve Zero-sum game is with minimax algrotihm which I used for the computer player. Also there is declination of this algorithm who are:
+- Minimax
+- Negamax
+- Negascrout
+
 ![minimax algorithm](https://lh4.googleusercontent.com/-ZmrQPNEpND8/Vm255R4wm3I/AAAAAAAAF1M/FPteyjWzmys/w1101-h728-no/minimax.png)
 
 ## Conclusion
