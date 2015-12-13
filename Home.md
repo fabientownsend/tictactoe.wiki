@@ -1,5 +1,5 @@
 # Unbeatable Tic-Tac-Toe
-![uml tic tac toe](https://www.dropbox.com/s/io6qwo30d6fswio/IMG_9908.JPG?dl=0)
+![uml tic tac toe](https://lh3.googleusercontent.com/-dyZO_8Om4as/Vm24NZ0f2NI/AAAAAAAAFz4/dVccF2yEh_Y/w1092-h728-no/IMG_9908.JPG)
 Welcome to the tictactoe wiki!
 
 ## Goal
