@@ -9,6 +9,14 @@ Welcome to the tictactoe wiki!
 [Source: wikipedia](https://en.wikipedia.org/wiki/Tic-tac-toe)
 
 ## Goal
+The goal is to write a Tic Tac Toe program, the program get three mode:
+- human v. computer
+- human v. human
+- computer v. computer).  
+
+The computer player never lose and win whenever possible.  
+The have the choice of which player goes first.
+
 I also learn:
 - Python
 - Continus integration 
