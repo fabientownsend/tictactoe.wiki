@@ -1,6 +1,12 @@
 # Unbeatable Tic-Tac-Toe
 ![desk](https://lh5.googleusercontent.com/-YYq2kZnOaiY/Vm25CMNDptI/AAAAAAAAF0g/GfsLUS15KMc/w1092-h728-no/IMG_9918.JPG)
 Welcome to the tictactoe wiki!
+> **Tic-tac-toe** (also known as **Noughts ans Crosses** or **Xs and Os**)
+> is a paper-and-pencil game for two players, X and O, who take turns making
+> the spaces in a 3x3 grid. The player who succeds in placing three of their
+> marks in a horizontal, vertical, or diagonal row wins the game.
+
+[Source: wikipedia](https://en.wikipedia.org/wiki/Tic-tac-toe)
 
 ## Goal
 I also learn:
