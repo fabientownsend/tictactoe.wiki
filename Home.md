@@ -31,10 +31,14 @@ For the continue integration I used [https://travis-ci.org](Travis) and [https:/
 ## Algorithm
 In game theory, games like Tic Tac Toe are part of Zero-sum game, whatever one player win; the other lose.
 A way to solve Zero-sum game is with minimax algrotihm which I used for the computer player. Also there is declination of this algorithm who are:
-- Minimax
+- **Minimax**
 - Negamax
 - Negascrout
 
+During the ``minimax`` a tree is created and there is two things that compose this tree; the depth and its nodes. The minimax algorithm need to explore each node so we can quickly come to the conclusion that the mode node you have the more depth your tree will and the time complexity will grown really fast.
+
+**Time complexity**: assuming ```b``` is the number of branch for each node (2 in our case), a ```d``` the depth of the tree; the time complexity will be **O(b^d)**
+
 ![minimax algorithm](https://lh4.googleusercontent.com/-ZmrQPNEpND8/Vm255R4wm3I/AAAAAAAAF1M/FPteyjWzmys/w1101-h728-no/minimax.png)
 
-## Conclusion
+## Conclusion  
