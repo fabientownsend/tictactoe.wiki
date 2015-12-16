@@ -1,6 +1,7 @@
 # Unbeatable Tic-Tac-Toe
 ![desk](https://lh5.googleusercontent.com/-YYq2kZnOaiY/Vm25CMNDptI/AAAAAAAAF0g/GfsLUS15KMc/w1092-h728-no/IMG_9918.JPG)
 
+## What is Tic-Tac-Toe
 > **Tic-tac-toe** (also known as **Noughts ans Crosses** or **Xs and Os**)
 > is a paper-and-pencil game for two players, X and O, who take turns making
 > the spaces in a 3x3 grid. The player who succeds in placing three of their
@@ -14,19 +15,27 @@ The goal is to write a Tic Tac Toe program, the program get three mode:
 - human v. human
 - computer v. computer
 
-The computer player never lose and win whenever possible.  
-The have the choice of which player goes first.
+The player have the choice of which player goes first.
+The computer player never lose and win whenever possible.
 
 I also learn:
+- Another way to learn a language
 - Python
-- Continus integration 
+- Continuous integration
+- Game theory
 
-For the continue integration I used [https://travis-ci.org](Travis) and [https://codecov.io](CodeCov) who have the advantage to be free, easy and quick to configure.
-
-## What is Tic-Tac-Toe
+Note that for the continue integration I used [Travis](https://travis-ci.org) and [CodeCov](https://codecov.io) who have the advantage to be free, easy and quick to configure.
 
 ## Architecture
 ![uml tic tac toe](https://lh3.googleusercontent.com/-dyZO_8Om4as/Vm24NZ0f2NI/AAAAAAAAFz4/dVccF2yEh_Y/w1092-h728-no/IMG_9908.JPG)
+
+The architecture is pretty simple, we have a game engine which manage the different objects: 
+- the board
+- the players (human and computer)
+- game rules
+- game user interface
+
+The main file is their for calling the three request of the exercise which are: select the type of game, which player should start and then launch the party. We can easily imagine make possible launch another party or make it able to change the kind of type of game.
 
 ## Algorithm
 In game theory, games like Tic Tac Toe are part of Zero-sum game, whatever one player win; the other lose.
@@ -39,6 +48,11 @@ During the ``minimax`` a tree is created and there is two things that compose th
 
 **Time complexity**: assuming ```b``` is the number of branch for each node (2 in our case), a ```d``` the depth of the tree; the time complexity will be **O(b^d)**
 
+Negamax is a simplication and Negascout an optimisation declination of Minimax.
+
+Also the Minimax have an amazing story, the chess computer [Deep blue](https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)) was able to looked ahead 12 plies, it was the first one algorithm to beat the chess world champion *Garry Kasparov*
+  
 ![minimax algorithm](https://lh4.googleusercontent.com/-ZmrQPNEpND8/Vm255R4wm3I/AAAAAAAAF1M/FPteyjWzmys/w1101-h728-no/minimax.png)
 
-## Conclusion  
+## Conclusion
+I really like to worked on this project, I get the opportunity to learn and improve about architecture, algorithm, clean code code and even history. It wasn't just to write some piece of code and make it work. I take the opportunity to also learn a Python (it could be something else to be honest) and I really feel that it's much better than anyone else tutorial. I'm really looking forward to get a code review now!
