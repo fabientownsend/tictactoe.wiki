@@ -10,21 +10,22 @@
 [Source: wikipedia](https://en.wikipedia.org/wiki/Tic-tac-toe)
 
 ## Goal
-The goal is to write a Tic Tac Toe program, the program get three mode:
+The goal is to write a Tic-Tac-Toe program.
+
+The program has three modes:
 - human v. computer
 - human v. human
 - computer v. computer
 
-The player have the choice of which player goes first.
-The computer player never lose and win whenever possible.
+The user can choose which player goes first. The computer player will never lose and win whenever possible.
 
-I also learn:
+I also learnt: 
 - Another way to learn a language
 - Python
 - Continuous integration
 - Game theory
 
-Note that for the continue integration I used [Travis](https://travis-ci.org) and [CodeCov](https://codecov.io) who have the advantage to be free, easy and quick to configure.
+Note that for the continuous integration I used [Travis](https://travis-ci.org) and [CodeCov](https://codecov.io), which both have the advantages of being free, easy and quick to configure.
 
 ## Architecture
 ![uml tic tac toe](https://lh3.googleusercontent.com/-dyZO_8Om4as/Vm24NZ0f2NI/AAAAAAAAFz4/dVccF2yEh_Y/w1092-h728-no/IMG_9908.JPG)
