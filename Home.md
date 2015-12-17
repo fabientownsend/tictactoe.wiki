@@ -1,7 +1,7 @@
 # Unbeatable Tic-Tac-Toe
 ![desk](https://lh5.googleusercontent.com/-YYq2kZnOaiY/Vm25CMNDptI/AAAAAAAAF0g/GfsLUS15KMc/w1092-h728-no/IMG_9918.JPG)
 
-## What is Tic-Tac-Toe
+## What is Tic-Tac-Toe?
 > **Tic-Tac-Toe** (also known as **Noughts and Crosses** or **Xs and Os**)
 > is a paper-and-pencil game for two players, X and O, who take turns marking
 > the spaces in a 3x3 grid. The player who succeeds in placing three of their
