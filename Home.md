@@ -44,7 +44,7 @@ In game theory, games like Tic-Tac-Toe are part of zero-sum game; one player win
 - Negamax
 - Negascrout
 
-During the ```minimax```, a tree is created and the tree is composed by two things: the depth and its nodes. The Minimax algorithm needs to explore each node so that we can quickly come to the conclusion that the mode node you have the more depth your tree will and the time complexity will grown really fast.
+During the ```minimax```, a tree is created and the tree is composed by two things: the depth and its nodes. The Minimax algorithm needs to explore each node so that we can quickly come to the conclusion that the more node you have the more depth your tree will and the time complexity will grown really fast.
 
 **Time complexity**: assuming ```b``` is the number of branch for each node (2 in our case), a ```d``` the depth of the tree; the time complexity will be **O(b^d)**
 
@@ -55,8 +55,6 @@ Also, Minimax has an amazing story. The chess computer [Deep blue](https://en.wi
 ![minimax algorithm](https://lh4.googleusercontent.com/-ZmrQPNEpND8/Vm255R4wm3I/AAAAAAAAF1M/FPteyjWzmys/w1101-h728-no/minimax.png)
 
 ## Conclusion
-I really enjoyed working on this project as it gave me the opportunity to learn and improve about different elements: architecture, algorithm, clean code code and even history. The task wasn't just to write a piece of code and make it work, but to implement a thoughtful solution that worked in the best way possible.
+I really enjoyed working on this project as it gave me the opportunity to learn and improve about different elements: architecture, algorithm, clean code and even history. The task wasn't just to write a piece of code and make it work, but to implement a thoughtful solution that worked in the best way possible.
 
-Additionally, I took the opportunity to learn Python - it could be something else to be honest - and I feel that this project helped me to practically apply what I have learnt in tutorials.
- 
 I'm really looking forward to get code reviews!
