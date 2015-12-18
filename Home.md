@@ -17,11 +17,11 @@ The program has three modes:
 - human v. human
 - computer v. computer
 
-The user can choose which player goes first. The computer player will never lose and win whenever possible.
+The user can choose which player goes first. The computer player will never lose and will win whenever possible.
 
 I also learnt: 
 - Another way to learn a language
-- Python
+- The Python programming language
 - Continuous integration
 - Game theory
 
@@ -39,18 +39,18 @@ The architecture is pretty simple. The game engine manages the following differe
 The main file calls the three requests of the exercise: selecting the type of game, selecting which player should start and then launching the party. With this code, it is easy to imagine that we could add new features such as encouraging the user to launch a new party by asking them if they want to try again.
  
 ## Algorithm
-In game theory, games like Tic-Tac-Toe are part of zero-sum game; one player wins, the other loses. A way to solve zero-sum game is with Minimax algorithm, which I used for the computer player. Also, there is declination of this algorithm which are:
+In game theory, games like Tic-Tac-Toe are called zero-sum game; one player wins, the other loses. One way to solve zero-sum game is with Minimax algorithm, which I used for the computer player. There are three variations of this algorithm:
 - **Minimax**
 - Negamax
 - Negascrout
 
-During the ```minimax```, a tree is created and the tree is composed by two things: the depth and its nodes. The Minimax algorithm needs to explore each node so that we can quickly come to the conclusion that the more node you have the more depth your tree will and the time complexity will grown really fast.
+As part of its algorithm, Minimax creates a tree which is composed of two things: the depth of the tree and its nodes. Because the Minimax algorithm needs to explore each node, we can conclude that the more nodes you have, the more depth your tree will have and as such, the time complexity will grow really fast.
 
 **Time complexity**: assuming ```b``` is the number of branch for each node (2 in our case), a ```d``` the depth of the tree; the time complexity will be **O(b^d)**
 
 Negamax is a simplication and Negascout an optimisation declination of Minimax.
 
-Also, Minimax has an amazing story. The chess computer [Deep blue](https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)) was able to looked ahead 12 plies; it was the first one algorithm to beat the chess world champion *Garry Kasparov*.
+As an algorithm, Minimax has an amazing story. The chess computer [Deep blue](https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)) was able to look ahead 12 plies; it was the first algorithm to beat the chess world champion *Garry Kasparov*.
 
 ![minimax algorithm](https://lh4.googleusercontent.com/-ZmrQPNEpND8/Vm255R4wm3I/AAAAAAAAF1M/FPteyjWzmys/w1101-h728-no/minimax.png)
 
