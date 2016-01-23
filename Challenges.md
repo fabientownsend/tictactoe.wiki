@@ -19,4 +19,4 @@ def setMark(self, position, mark):
     column = position - row*self.boardSize
     self.board[row][column] = mark
 ```
-The interesting fact, for both of them the Big-O is (O)n when the Little-O was o(1) and became o(3)
+The interesting fact, for both of them the Big-O is a constant also know as O(1) when the Little-O was o(1) and became o(3)
