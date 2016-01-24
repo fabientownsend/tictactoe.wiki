@@ -57,7 +57,7 @@ def setMarkRow(self, board, mark, row):
 
         return board
 ```
-conclusion: I think this case is really a great example about how a datastructure changed can impact your code and its tests and require a lot of refactoring. I would just quote Linus Torvalds: *"Bad programmers worry about the code. Good programmers worry about data structures and their relationships."*
+conclusion: I think this case is really a great example about how a datastructure changed can impact your code and its tests and require a lot of refactoring. I would just quote **Linus Torvalds**: *"Bad programmers worry about the code. Good programmers worry about data structures and their relationships."*
 
 ## Algorithm
 Their is an interesting change, the data structure used before was a an array which became an 2 dimention array. 
