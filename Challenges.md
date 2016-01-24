@@ -4,6 +4,11 @@ Here is an example: [example](https://github.com/fabientownsend/tictactoe/pull/1
 
 ## Testing
 
+
+### Scalability of the test and maintenability
+
+Here is an example of a refactoring of tests; the next method ```testWin_whenLineOneWin``` was multiplied by three but since the board became scalable it doesn't make sence to have three test for each row/column.
+
 ```python
     def testWin_whenLineOneWin(self):
         boardSize = 3
@@ -18,6 +23,8 @@ Here is an example: [example](https://github.com/fabientownsend/tictactoe/pull/1
         self.assertTrue(self.gamePolicy.win(board, Marks.cross))
 ```
 
+Firstly I just create the method ```setMarkRow``` to create a board with the marks set where in need to my tests.
+
 ```python
 def testWin_whenLineOneWin(self):
     mark = Marks.cross
@@ -29,6 +36,26 @@ def testWin_whenLineOneWin(self):
 
     self.assertTrue(isWinningRow)
     self.assertTrue(self.gamePolicy.win(board, mark))
+```
+
+Then I remove the two others method, rename the method that I refactored and it test each row that excist in the board, in this case it's three row but it could be as much as we want.
+
+```python
+def testWin_whenRowsAreWin(self):
+    mark = Marks.cross
+    board = self.getEmptyBoardSize(3)
+
+    for row in range(len(board)):
+        board = self.setMarkRow(board, mark, row)
+
+        self.assertTrue(self.gamePolicy.rowMarked(row, board, mark))
+        self.assertTrue(self.gamePolicy.win(board, Marks.cross))
+
+def setMarkRow(self, board, mark, row):
+    for column in range(len(board)):
+        board[row][column] = mark
+
+        return board
 ```
 
 ## Algorithm
