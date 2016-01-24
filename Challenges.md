@@ -4,6 +4,31 @@ Here is an example: [example](https://github.com/fabientownsend/tictactoe/pull/1
 
 ## Testing
 
+### Test directory structure
+In the previous version, inspired from the excelent book How [Working Effectively with Legacy Code](http://www.amazon.co.uk/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052/ref=sr_1_1) (chapeter 18: My Test Code Is in the Way) I got a structure like that:
+
+```
+project
+|-- MyClass
+|-- MyClassTest
+```
+
+The author write some really interesting point: *"it's important to consider how easy it will be to navigate back and forth between your classes and your tests"*, *"People will just stop writing tests, and the work will go slower"* & *"Above all, if you choose to separate test and production code, make sure it is for a good reason."*
+
+So his technical is to put all the code into the same directory (with a good convention name) unless you don't want to deliver the tests with the production code. 
+
+However, after testing his solution previously I decided to move my files into a tests directory. I felt that my files start to became a bit messy to be all mix together (even with the name convention). Moreover it's still pretty simple to navigate between my file with an extention like ctrp for vim.
+
+I find my tests file easier to identify, launch and even if it's not my case if I want to remove them, I just to move the directory tests.
+
+My project now look like that:
+
+```
+project
+|-- MyClass
+|-- /tests
+    |-- MyClassTest
+```
 
 ### Scalability of the test and maintenability
 
