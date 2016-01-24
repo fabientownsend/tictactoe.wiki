@@ -12,7 +12,7 @@ Here is an example: [example](https://github.com/fabientownsend/tictactoe/pull/1
         for column in range(boardSize):
             board[rowOne][column] = Marks.cross
 
-        isWinningRow = self.gamePolicy.rowMarked(row, board, Marks.cross)
+        isWinningRow = self.gamePolicy.rowMarked(rowOne, board, Marks.cross)
 
         self.assertTrue(isWinningRow)
         self.assertTrue(self.gamePolicy.win(board, Marks.cross))
@@ -25,7 +25,7 @@ def testWin_whenLineOneWin(self):
     board = self.getEmptyBoard(boardSize)
     board = setMarkRow(board, mark, row)
 
-    isWinningRow = self.gamePolicy.rowMarked(rowOne, board, mark)
+    isWinningRow = self.gamePolicy.rowMarked(row, board, mark)
 
     self.assertTrue(isWinningRow)
     self.assertTrue(self.gamePolicy.win(board, mark))
