@@ -1,3 +1,11 @@
+I got two challenge:
+- Make my board Scalable
+- Test my "play()" method
+
+To change the scalability of the board was really insteresting, I could figure out how my class wasn't enought abstract and how it impact all my code to simply change a data structure from an array to an two dimentional array. Also as my class is called board it should be scalable, because I used my board for a tic tac toe it would never grown so limit it with an array was fine but in this case I should call it something like TicTacToeBoard.
+
+In my first attempt I get 92% of test coverage, I was fine with that felt that I pushed the test coverage as far as it could. But the reallity is that testing, every case, require effort than just compare an upout to you expectation.
+
 When you merge two branch [codecov](https://codecov.io) give you some metrics about the test coverage evolution!
 Here is an example: [example](https://github.com/fabientownsend/tictactoe/pull/1)
 ![Codcov metrics](https://lh3.googleusercontent.com/-lBbPJYA_kCE/VpbIpbc8nZI/AAAAAAAAF3Y/IRstmZR01PQ/w1437-h642-no/codcov.png)
@@ -25,7 +33,8 @@ My project now look like that:
 
 ```
 project
-|-- MyClass
+|-- /src
+    |--MyClass
 |-- /tests
     |-- MyClassTest
 ```
