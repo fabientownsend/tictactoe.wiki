@@ -113,4 +113,4 @@ The interesting fact, for both of them the Big-O is a constant also know as O(1)
 
 # Undecided or trade off
 Do not repeat yourself, cf board
-The board datastructure isn't abstract for all class
+The board datastructure isn't abstract for all class (policy/ui)
