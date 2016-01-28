@@ -1,5 +1,5 @@
-For this second iteration I got challenge on two point: 
-- Make the Tic Tac Toe's board Scalable
+For this second iteration I got challenged: 
+- Make the Tic Tac Toe's board scalable
 - Test the "play()" method
 
 Through those two challenges I want to speak about **refactoring** and **testing**.
@@ -14,7 +14,11 @@ I would like to start quoting **Linus Torvalds**:
 
 > Bad programmers worry about the code. Good programmers worry about data structures and their relationships.
 
-I used an simple array for my board assuming that my board will keep the same size and then get really simple algorithm complexity O(1), but, my class was class board and no TicTacToeBoard, either ask if the size could change. According to this decision my code became fragile, to change this datastructure I get to change 4 classes and its tests.
+I used an simple array for my board assuming that my board will keep the same size and then get really simple algorithm complexity O(1), this decision make my code became fragile, to change this datastructure I get to change 4 classes and its tests.
+
+I also move out the exception handler that we could find into human and game_engine to console_io, closer to the point it could happen. Moreover, imagining next time I want to use a GUI.
+
+Some topics I really want to dive deep are: the SOLID principles, component design and design patterns
 
 ### Algorithm
 Their is an interesting change, the data structure used before was a an array which became an 2 dimention array. 
@@ -149,3 +153,5 @@ conclusion: I think this case is really a great example about how a datastructur
 Undecided or trade off
 Do not repeat yourself, cf board
 The board datastructure isn't abstract for all class (policy/ui)
+
+There is some things that I really would like to explore, as implement a GUI, improve the perfomance with another algorithm or even try how to implement a C++ module
