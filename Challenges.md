@@ -14,9 +14,12 @@ I would like to start quoting **Linus Torvalds**:
 
 > Bad programmers worry about the code. Good programmers worry about data structures and their relationships.
 
-I used an simple array for my board assuming that my board will keep the same size and then get really simple algorithm complexity O(1), this decision make my code became fragile, to change this datastructure I get to change 4 classes and its tests.
+I used an simple array for my board assuming that my board will keep the same size and then get really simple datastructe for my verification and modification, this decision make my code became fragile, to change this datastructure I get to change 4 classes and its tests. Hopefully my code was tested plus the git branch system I could stay really confident in my modification, I also discover an awesome feature of [codecov](https://codecov.io) which desplay some data before each merge.
 
-I also move out the exception handler that we could find into human and game_engine to console_io, closer to the point it could happen. Moreover, imagining next time I want to use a GUI.
+[example](https://github.com/fabientownsend/tictactoe/pull/1)
+![Codcov metrics](https://lh3.googleusercontent.com/-lBbPJYA_kCE/VpbIpbc8nZI/AAAAAAAAF3Y/IRstmZR01PQ/w1437-h642-no/codcov.png)
+
+I also about the IO management, I moved out the exception handler that we could find into human and game_engine to console_io, closer to the point it could happen. I really would try in a next step  test to inject a GUI to replace the console_io and see if I done the job well. 
 
 Some topics I really want to dive deep are: the SOLID principles, component design and design patterns
 
@@ -62,10 +65,6 @@ and finally different methodologie
 The point is that, testing is really an huge topic. I was already aware of the subject after read book like *Essential Skills for the agile developer*, *clean code*, *Working Effectively with Legacy Code* but still, in my first iteration when I reach 92% I was persuaded that it was complicated to do more.
 
 In my first attempt I get 92% of test coverage, I was fine with that felt that I pushed the test coverage as far as it could. But the reallity is that testing, every case, require effort than just compare an upout to you expectation.
-
-When you merge two branch [codecov](https://codecov.io) give you some metrics about the test coverage evolution!
-Here is an example: [example](https://github.com/fabientownsend/tictactoe/pull/1)
-![Codcov metrics](https://lh3.googleusercontent.com/-lBbPJYA_kCE/VpbIpbc8nZI/AAAAAAAAF3Y/IRstmZR01PQ/w1437-h642-no/codcov.png)
 
 ### Test directory structure
 In the previous version, inspired from the excelent book How [Working Effectively with Legacy Code](http://www.amazon.co.uk/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052/ref=sr_1_1) (chapeter 18: My Test Code Is in the Way) I got a structure like that:
