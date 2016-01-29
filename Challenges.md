@@ -1,14 +1,15 @@
-For this second iteration I got challenged: 
-- Make the Tic Tac Toe's board scalable
-- Test the "play()" method
-
-Through those two challenges I want to speak about **refactoring** and **testing**.
-
-Firstly I would like to figure out the matter of those challenge, or at least the way I see them. Changing the scalability of the board, in my case I get to change my data structure. It's really interesting how just changing a data-structure can show off the fragility because of the strong coupling between classes and tests. I would like to start quoting **Linus Torvalds**:
+For the second iteration, I was given two challenges:
+- To make the game board scalable
+- To test the "play()" method
+ 
+I will discuss these two challenges in further detail as I feel this is a necessary step in understanding the impact of both challenges.
+ 
+Firstly, I had to reconsider the data structure in order to change the scalability of the board. In the first version of this project, I couldn’t change the size of the board without breaking the display board, the game policy, etc. The choice to change the data structure was very important in order to allow flexibility in terms of the board size and to enable the game policy to work as expected. It was really interesting to see how changing the data structure can highlight the fragility of the project because of the strong coupling between classes and tests. I would like to start quoting **Linus Torvalds**:
 
 > Bad programmers worry about the code. Good programmers worry about data structures and their relationships.
+ 
+The second challenge accentuates that testing is more than just testing an output with your expectation. We have to really think about our tests at least as much as our code; they can help to improve the design of the code, its robustness and document it. When struggling to test complicated methods, it can be tempting to think that there is no way to do so. This is a matter of perspective and requires endurance from the engineer, research and guidance; sometimes all three elements are needed in equal measure and sometimes less so.
 
-Also the second challenge show that testing is more than just testing an output with your expectation. We have to really thing about our test at least as much as our code, they are their to improve the design of the code, its robustness and document it, so even if it seems complicated, it must have a way to test it anyway.
 
 ## Refactoring
 
