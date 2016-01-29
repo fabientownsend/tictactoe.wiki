@@ -4,24 +4,24 @@ For this second iteration I got challenged:
 
 Through those two challenges I want to speak about **refactoring** and **testing**.
 
-Firstly I would like to figure out the matter of those challenge, or at least the way I see them. Changing the scalability of the board, in my case I get to change my data structure. It's really interesting how just changing a data-structure can show off the fragility because of the strong coupling between classes and tests.
+Firstly I would like to figure out the matter of those challenge, or at least the way I see them. Changing the scalability of the board, in my case I get to change my data structure. It's really interesting how just changing a data-structure can show off the fragility because of the strong coupling between classes and tests. I would like to start quoting **Linus Torvalds**:
+
+> Bad programmers worry about the code. Good programmers worry about data structures and their relationships.
 
 Also the second challenge show that testing is more than just testing an output with your expectation. We have to really thing about our test at least as much as our code, they are their to improve the design of the code, its robustness and document it, so even if it seems complicated, it must have a way to test it anyway.
 
 ## Refactoring
 
-I would like to start quoting **Linus Torvalds**: 
+The refactoring is really interesting; we have so many reason to refactor a code, to simply improve a variable's name, implement a new feature or fix some nasty bugs. The refactoring is a proof the refactoring is also link by the fact that coding can be "artistic" in a way their isn't only one way to solve a problem, that's why I think that it's a great ability to know when to stop.
 
-> Bad programmers worry about the code. Good programmers worry about data structures and their relationships.
+In my case I got to refactor my board's datastructure. I used a simple array for my board assuming that my board will keep the same size but this decision made my code became fragile and no modulable. For that I decide to change my board's datastrucre, the simple fact to change one datastructure made me refactor four classes and its tests. Hopefully my code was tested plus the git branch system I could stay really confident in my modification.
 
-I used an simple array for my board assuming that my board will keep the same size and then get really simple datastructe for my verification and modification, this decision make my code became fragile, to change this datastructure I get to change 4 classes and its tests. Hopefully my code was tested plus the git branch system I could stay really confident in my modification, I also discover an awesome feature of [codecov](https://codecov.io) which desplay some data before each merge.
+I also discover an awesome feature of [codecov](https://codecov.io) which desplay some data before each merge.
 
 [example](https://github.com/fabientownsend/tictactoe/pull/1)
 ![Codcov metrics](https://lh3.googleusercontent.com/-lBbPJYA_kCE/VpbIpbc8nZI/AAAAAAAAF3Y/IRstmZR01PQ/w1437-h642-no/codcov.png)
 
-I also about the IO management, I moved out the exception handler that we could find into human and game_engine to console_io, closer to the point it could happen. I really would try in a next step  test to inject a GUI to replace the console_io and see if I done the job well. 
-
-Some topics I really want to dive deep are: the SOLID principles, component design and design patterns
+I also refactored my "interface" management, I moved out the exception handler that we could find into human and game_engine to a new class console_IO, closer to the point it could happen. I then injected that new class into game_interface. I really would like to try to inject instead of the console_IO a GUI_IO to test the modularity of my code.
 
 ### Algorithm
 Their is an interesting change, the data structure used before was a an array which became an 2 dimention array. 
@@ -62,9 +62,9 @@ and finally different methodologie
 - Acceptance Test Driven Development (ATDD)
 - Behavior-Driven Development (BDD)
 
-The point is that, testing is really an huge topic. I was already aware of the subject after read book like *Essential Skills for the agile developer*, *clean code*, *Working Effectively with Legacy Code* but still, in my first iteration when I reach 92% I was persuaded that it was complicated to do more.
+The point is that, testing is really an huge topic. I was already aware of the subject after read some book like *Essential Skills for the agile developer*, *clean code*, *Working Effectively with Legacy Code* but still, in my first iteration when I reach 92% I was persuaded that I finished the job.
 
-In my first attempt I get 92% of test coverage, I was fine with that felt that I pushed the test coverage as far as it could. But the reallity is that testing, every case, require effort than just compare an upout to you expectation.
+But the reallity is that testing, every case, require effort than just compare an upout to you expectation. I figure out how much I have still to learn about this subject.
 
 ### Test directory structure
 In the previous version, inspired from the excelent book How [Working Effectively with Legacy Code](http://www.amazon.co.uk/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052/ref=sr_1_1) (chapeter 18: My Test Code Is in the Way) I got a structure like that:
@@ -149,8 +149,19 @@ conclusion: I think this case is really a great example about how a datastructur
 
 
 #Conclusion
+I'm really excited about those both iteration of this project.
+
 Undecided or trade off
 Do not repeat yourself, cf board
-The board datastructure isn't abstract for all class (policy/ui)
 
-There is some things that I really would like to explore, as implement a GUI, improve the perfomance with another algorithm or even try how to implement a C++ module
+I really want to improve and be more disiplined about the SOLID principle and learn more about 
+Get excited
+
+I already feel the benefites
+
+
+Some idea I could try to explore with my project:
+- Arrange the different kind of tests
+- Improve the perfomence drive by a tool like dtrace
+- Imlement a GUI
+- Implement en C++ module
