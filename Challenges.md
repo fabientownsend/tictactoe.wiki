@@ -4,7 +4,7 @@ For the second iteration, I was given two challenges:
  
 I will discuss these two challenges in further detail as I feel this is a necessary step in understanding the impact of both challenges.
  
-Firstly, I had to reconsider the data structure in order to change the scalability of the board. In the first version of this project, I couldn’t change the size of the board without breaking the display board, the game policy, etc. The choice to change the data structure was very important in order to allow flexibility in terms of the board size and to enable the game policy to work as expected. It was really interesting to see how changing the data structure can highlight the fragility of the project because of the strong coupling between classes and tests. I would like to start quoting **Linus Torvalds**:
+Firstly, I had to reconsider the data structure in order to change the scalability of the board. In the first version of this project, I couldn’t change the size of the board without breaking the display board, the game policy, etc. The choice to change the data structure was very important in order to allow flexibility in terms of the board size and to enable the game policy to work as expected. It was really interesting to see how changing the data structure can highlight the fragility of the project because of the strong coupling between classes and tests. I would like to quoting **Linus Torvalds**:
 
 > Bad programmers worry about the code. Good programmers worry about data structures and their relationships.
  
