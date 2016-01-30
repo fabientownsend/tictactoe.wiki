@@ -132,19 +132,19 @@ conclusion: I think this case is really a great example about how a datastructur
 
 
 #Conclusion
-I'm really excited about those both iteration of this project.
+I'm really excited about those both iteration of this project. I a short couple of time I really learnt a lot about TDD, algorithm and improve my way to code by intention.
+
 
 Undecided or trade off
 Do not repeat yourself, cf board
 
 I really want to improve and be more disiplined about the SOLID principle and learn more about 
-Get excited
 
 I already feel the benefites
 
 
 Some idea I could try to explore with my project:
-- Arrange the different kind of tests
+- Sort of the different kind of tests
 - Improve the perfomence drive by a tool like dtrace
 - Imlement a GUI
 - Implement en C++ module
