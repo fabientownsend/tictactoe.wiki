@@ -132,16 +132,27 @@ conclusion: I think this case is really a great example about how a datastructur
 
 
 #Conclusion
-I'm really excited about those both iteration of this project. I a short couple of time I really learnt a lot about TDD, algorithm and improve my way to code by intention.
+I'm really excited about those both iteration of this project. In a short couple of time why a simple subject and a code review, I really learnt a lot about TDD, algorithm and improve my way to code by intention I already feel the benefites.
 
+Despite of that, I can also feel my lack, which also help me to know where I need to improve.
+For exemple:
+```python
+def set_mark(self, position, mark):
+    row =  position/self.board_width
+    column = position - row*self.board_width
+    self.board[row][column] = mark
 
-Undecided or trade off
-Do not repeat yourself, cf board
+def get_mark(self, position):
+    row =  position/self.board_width
+    column = position - row*self.board_width
+    return self.board[row][column]
+````
 
-I really want to improve and be more disiplined about the SOLID principle and learn more about 
+this part do not respect the rule *Do Not Repeat Yourself*, but any solutions who pop to my mind seems better in my opinion; shall I create a method with global variable self.row and self.column or new class, or a just? Does it sounds overdesigned in some way?
 
-I already feel the benefites
+With this feeling of **undecided or trade off** I let it like that, thought that both repetition are enough close to avoid to become worst and enough easy to be refactored if it's needed.
 
+So, I really want improve and be more disiplined about the SOLID principle and learn more about.
 
 Some idea I could try to explore with my project:
 - Sort of the different kind of tests
