@@ -13,16 +13,16 @@ The second challenge accentuates that testing is more than just testing an outpu
 
 ## Refactoring
 
-The refactoring is really interesting; we have so many reason to refactor a code, to simply improve a variable's name, implement a new feature or fix some nasty bugs. The refactoring is a proof the refactoring is also link by the fact that coding can be "artistic" in a way their isn't only one way to solve a problem, that's why I think that it's a great ability to know when to stop.
+Refactoring is really interesting; we have so many reasons to refactor our code, whether it be to simply improve a variable's name, implement a new feature or fix some nasty bugs. Refactoring also demonstrates that coding can be “artistic" in that their isn't only one way to solve a problem. That's why I think i’s great to have the ability to know when to stop.
 
-In my case I got to refactor my board's datastructure. I used a simple array for my board assuming that my board will keep the same size but this decision made my code became fragile and no modulable. For that I decide to change my board's datastrucre, the simple fact to change one datastructure made me refactor four classes and its tests. Hopefully my code was tested plus the git branch system I could stay really confident in my modification.
+In my case I started by refactoring my board's data structure. I had used a simple array for my board assuming that it would never need to be a different size, however, this decision made my code a bit fragile and less modular than it could be. As such, I decided to change my board's data structure. This simple change to the data structure led me to also refactor four other classes and their associated tests. Hopefully, testing and the use of the git branch system will led me feel really confident about my modifications.
 
 I also discover an awesome feature of [codecov](https://codecov.io) which desplay some data before each merge.
 
 [example](https://github.com/fabientownsend/tictactoe/pull/1)
 ![Codcov metrics](https://lh3.googleusercontent.com/-lBbPJYA_kCE/VpbIpbc8nZI/AAAAAAAAF3Y/IRstmZR01PQ/w1437-h642-no/codcov.png)
 
-I also refactored my "interface" management, I moved out the exception handler that we could find into human and game_engine to a new class console_IO, closer to the point it could happen. I then injected that new class into game_interface. I really would like to try to inject instead of the console_IO a GUI_IO to test the modularity of my code.
+I also refactored my "interface” management code by moving the exception handlers found in the human and game_engine classes into a new console_IO class. This puts the exception handling closer to the point where exceptions can occur. I then injected this new class into the game_interface. To test the modularity of my code, one thing I would really like to try is to inject a GUI_IO class into the game_interface instead of the console_IO class.
 
 ### Algorithm
 Their is an interesting change, the data structure used before was a an array which became an 2 dimention array. 
