@@ -43,29 +43,11 @@ def setMark(self, position, mark):
 The interesting fact, for both of them the Big-O is a constant also know as O(1) when the Little-O was o(1) and became o(3)
 
 ## Testing
-The testing is really a huge subject, their is so many different types of testing:
-- unit test
-- integration test
-- manual test
-- smocking test
-- canary test
-- ...
+The testing is really a wide subject, their is so many different types of testing: unit test, integration, test manual test, smocking test, canary test, ... Then I learnt their are also different way to test with: dummies, stubs, spie, mocks, fakes. And finally different methodologie: Test-driven development (TDD), Acceptance Test Driven Development (ATDD), Behavior-Driven Development (BDD)
 
-Then we have different way to test with (learn those through the challenge):
-- dummies
-- stubs
-- spies
-- mocks
-- fakes
+I was already aware of the subject after read some amazing books like *Essential Skills for the agile developer*, *clean code*, *Working Effectively with Legacy Code* but, still, I didn't realized the among of knowledge required to master this subject.
 
-and finally different methodologie
-- Test-driven development (TDD)
-- Acceptance Test Driven Development (ATDD)
-- Behavior-Driven Development (BDD)
-
-The point is that, testing is really an huge topic. I was already aware of the subject after read some book like *Essential Skills for the agile developer*, *clean code*, *Working Effectively with Legacy Code* but still, in my first iteration when I reach 92% I was persuaded that I finished the job.
-
-But the reallity is that testing, every case, require effort than just compare an upout to you expectation. I figure out how much I have still to learn about this subject.
+Anyway, to archive this second challenge I started to improve my test covering and surprise myself to reach the 100%. In the first iteration I was stuck at 92%, after some reasearch about advanced TDD I found out how I could tests some ticky methods like recursive afte then I decide to sort out my tests with improving the test directory structure.
 
 ### Test directory structure
 In the previous version, inspired from the excelent book How [Working Effectively with Legacy Code](http://www.amazon.co.uk/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052/ref=sr_1_1) (chapeter 18: My Test Code Is in the Way) I got a structure like that:
@@ -80,9 +62,9 @@ The author write some really interesting point: *"it's important to consider how
 
 So his technical is to put all the code into the same directory (with a good convention name) unless you don't want to deliver the tests with the production code. 
 
-However, after testing his solution previously I decided to move my files into a tests directory. I felt that my files start to became a bit messy to be all mix together (even with the name convention). Moreover it's still pretty simple to navigate between my file with an extention like ctrp for vim.
+Despite, after testing his solution previously I decided to move my files into a tests directory. I felt that my only one files start to became and a bit messy. Moreover it's still pretty simple to navigate between my file with an extention like CTRP for vim.
 
-I find my tests file easier to identify, launch and even if it's not my case if I want to remove them, I just to move the directory tests.
+After then, I found my tests file easier to identify, launch and it w
 
 My project now look like that:
 
@@ -127,7 +109,7 @@ def testWin_whenLineOneWin(self):
     self.assertTrue(self.gamePolicy.win(board, mark))
 ```
 
-Then I remove the two others method, rename the method that I refactored and it test each row that excist in the board, in this case it's three row but it could be as much as we want.
+Then I remove the two others method testWin_whenLineTwoWin and testWin_whenLineThreeWin, rename the method that I refactored and it test each row that excist in the board, in this case it's three row but it could be as much as we want.
 
 ```python
 def testWin_whenRowsAreWin(self):
