@@ -155,6 +155,7 @@ With this feeling of **undecided or trade off** I let it like that, thought that
 So, I really want improve and be more disiplined about the SOLID principle and learn more about.
 
 Some idea I could try to explore with my project:
+- Add another language for the UI
 - Sort of the different kind of tests
 - Improve the perfomence drive by a tool like dtrace
 - Imlement a GUI
