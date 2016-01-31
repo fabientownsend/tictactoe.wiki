@@ -132,9 +132,9 @@ conclusion: I think this case is really a great example about how a datastructur
 
 
 #Conclusion
-I'm really excited about those both iteration of this project. In a short couple of time why a simple subject and a code review, I really learnt a lot about TDD, algorithm and improve my way to code by intention I already feel the benefites.
+I'm really excited both of these iterations of this project. In a short time, with a simple subject and a code review, I really ended up learning a lot about TDD, algorithms and way to improve my code through coding by intention. I am already realizing the benefites.
 
-Despite of that, I can also feel my lack, which also help me to know where I need to improve.
+This process has also helped my find areas where I need to improve.
 For exemple:
 ```python
 def set_mark(self, position, mark):
@@ -148,11 +148,11 @@ def get_mark(self, position):
     return self.board[row][column]
 ````
 
-this part do not respect the rule *Do Not Repeat Yourself*, but any solutions who pop to my mind seems better in my opinion; shall I create a method with global variable self.row and self.column or new class, or a just? Does it sounds overdesigned in some way?
+The first two lines of code in each of these methods do not respect the rule *Do Not Repeat Yourself*, but any solution that pops into my head seems better in my opinion; should I create a method with a global variable self.row and self.column or a new class, or a new method? Or, does all that sound over-designed in some way?
 
-With this feeling of **undecided or trade off** I let it like that, thought that both repetition are enough close to avoid to become worst and enough easy to be refactored if it's needed.
+I felt undecided about the trade-offs, so I left it like that. I thought that both iterations were close enough that neither would be worse than the other. And if need be, both would be easy to refactor.
 
-So, I really want improve and be more disiplined about the SOLID principle and learn more about.
+So, I really want improve and be more disiplined about the SOLID principles, component principles and to learn more about them.
 
 Some idea I could try to explore with my project:
 - Add another language for the UI
