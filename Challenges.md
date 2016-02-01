@@ -151,7 +151,7 @@ The first two lines of code in each of these methods do not respect the rule Do 
 
 I felt undecided about the trade-offs, so I left it like that. I thought that both iterations were close enough that neither would be worse than the other. And if need be, both would be easy to refactor.
 
-So, I really want improve and be more disciplined about the SOLID principles, component principles and to learn more about them.
+So, I would like to improve by being more disciplined with the application of the SOLID principles; not just understanding them but truly mastering them. I would also like to learn more about component principles and research design pattern. By doing this, I will be able to use my project as a means to test my knowledge on subjects that I have learnt about. This is a great opportunity to practically apply the knowledge to a project to see what works, what doesn't and what I could brush up on.
 
 Some ideas that I could try to explore with my project:
 - Add another language for the UI
