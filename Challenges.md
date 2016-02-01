@@ -132,9 +132,9 @@ conclusion: I think this case is really a great example about how a datastructur
 
 
 #Conclusion
-I'm really excited both of these iterations of this project. In a short time, with a simple subject and a code review, I really ended up learning a lot about TDD, algorithms and way to improve my code through coding by intention. I am already realizing the benefites.
+I really enjoyed working on both iterations of this project as they gave me the opportunity to further my knowledge and to improve my skill. In just a short amount of time, I furthered my knowledge on TDD, algorithm and the way to improve my code through coding by intention.  I am already realising the benefits!
 
-This process has also helped my find areas where I need to improve.
+This process has also helped me to find areas that I would like to improve in. For example:
 For exemple:
 ```python
 def set_mark(self, position, mark):
@@ -147,14 +147,13 @@ def get_mark(self, position):
     column = position - row*self.board_width
     return self.board[row][column]
 ````
-
-The first two lines of code in each of these methods do not respect the rule *Do Not Repeat Yourself*, but any solution that pops into my head seems better in my opinion; should I create a method with a global variable self.row and self.column or a new class, or a new method? Or, does all that sound over-designed in some way?
+The first two lines of code in each of these methods do not respect the rule Do Not Repeat Yourself, but any solution that pops into my head seems better in my opinion; should I create a method with a global variable self.row and self.column or a new class, or a new method? Or, does all that sound over-designed in some way?
 
 I felt undecided about the trade-offs, so I left it like that. I thought that both iterations were close enough that neither would be worse than the other. And if need be, both would be easy to refactor.
 
-So, I really want improve and be more disiplined about the SOLID principles, component principles and to learn more about them.
+So, I really want improve and be more disciplined about the SOLID principles, component principles and to learn more about them.
 
-Some idea I could try to explore with my project:
+Some ideas that I could try to explore with my project:
 - Add another language for the UI
 - Sort of the different kind of tests
 - Improve the perfomence drive by a tool like dtrace
