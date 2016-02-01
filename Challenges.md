@@ -155,7 +155,7 @@ So, I would like to improve by being more disciplined with the application of th
 
 Some ideas that I could try to explore with my project:
 - Add another language for the UI
-- Sort of the different kind of tests
+- Improve and sort of the different kind of tests
 - Improve the perfomence drive by a tool like dtrace
 - Imlement a GUI
 - Implement en C++ module
