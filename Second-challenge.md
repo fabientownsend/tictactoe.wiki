@@ -1,0 +1,1 @@
+How to transform a minimax to alpha-beta: https://github.com/fabientownsend/tictactoe/commit/578c8e7ceee90518086400a17936814a0dc8b069
